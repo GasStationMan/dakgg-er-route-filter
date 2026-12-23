@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "DAK.GG 이리 루트 추천기",
+  "version": "1.9.3",
+  "description": "닥지지(dak.gg) 실험체 자동감지·다무기군 완전 격리·메테오+→다이아+ 유동전환·미스릴×In1000 상위권 선택검증 TOP 5",
+  "icons": {
+    "64": "icons/icon64.png"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://dak.gg/er/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "DAK.GG 이리 루트 추천기",
+    "default_icon": {
+      "64": "icons/icon64.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://dak.gg/er*"
+      ],
+      "js": [
+        "content.js"
+      ]
+    }
+  ]
+}
