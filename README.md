@@ -1,320 +1,52 @@
-[README.md](https://github.com/user-attachments/files/36748634/README.md)
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
-    <meta http-equiv="Pragma" content="no-cache" />
-    <meta http-equiv="Expires" content="0" />
-    <title>Cookie check</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    <style>
-      :root {
-        color-scheme: light dark;
-      }
+# DAK.GG 최적 루트 필터 (Chrome / Edge / Whale 확장 프로그램)
 
-      body {
-        font-family: 'Inter', Helvetica, Arial, sans-serif;
-        background: light-dark(#F8F8F7, #191919);
-        color: light-dark(#1f1f1f, #e3e3e3);
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        box-sizing: border-box;
-        min-height: 100vh;
-        margin: 0;
-        padding: 20px;
-        text-align: center;
-      }
+닥지지(`dak.gg/er`)에서 이터널 리턴 루트를 검색할 때 **다무기군 데이터가 섞이거나 표본 부족으로 애매한 루트가 잡히는 문제를 해결**하기 위해 제작된 크롬 확장 프로그램입니다.
 
-      .container {
-        background: light-dark(#FFFFFF, #1F1F1F);
-        padding: 32px;
-        border-radius: 16px;
-        border: 1px solid light-dark(#E2E3E4, #3E3E3E);
-        max-width: min(80%, 500px);
-        width: 100%;
-        color: light-dark(#2B2D31, #D4D4D4);
-      }
+👉 **[최신 버전 다운로드 및 안내 페이지 바로가기](https://본인깃허브아이디.github.io/저장소이름/)**  
+*(위 페이지에서 항상 최신 버전 `.zip` 파일과 패치 노트를 확인하실 수 있습니다.)*
 
-      h1 {
-        font-size: 20px;
-        font-weight: 500;
-        margin-top: 1rem;
-        margin-bottom: 1rem;
-        color: light-dark(#2B2D31, #D4D4D4);
-      }
+---
 
-      p {
-        font-size: 14px;
-        color: light-dark(#2B2D31, #D4D4D4);
-        line-height: 21px;
-        margin: 0 0 1.5rem 0;
-      }
+## ✨ 주요 기능
 
-      .icon {
-        margin-bottom: 1rem;
-        line-height: 0;
-      }
+* **92종 실험체 빠른 검색:** 원하는 실험체와 무기군을 즉시 검색하고 필터링합니다.
+* **다무기군 데이터 완전 격리:** 여러 무기를 사용하는 실험체도 무기별 통계가 서로 섞이지 않도록 완벽히 분리합니다.
+* **상위 티어 교차검증 TOP 5:** 메테오라이트+ 및 In1000 상위권 티어 데이터를 교차 검증하여 신뢰도 높은 최적 루트 TOP 5를 추출합니다.
+* **자동 폴백(Fallback) 전환:** 상위 티어 표본이 적어 기준을 통과하는 루트가 부족할 경우, 자동으로 기존 분석 방식으로 전환해 결과를 제공합니다.
 
-      .button-container {
-        display: flex;
-        justify-content: flex-end;
-        gap: 10px;
-        margin-top: 2rem;
-      }
+---
 
-      button {
-        background-color: light-dark(#fff, #323232);
-        color: light-dark(#2B2D31, #FCFCFC);
-        border: 1px solid light-dark(#E2E3E4, #3E3E3E);
-        border-radius: 12px;
-        padding: 8px 12px;
-        font-size: 14px;
-        line-height: 21px;
-        cursor: pointer;
-        transition: background-color 0.2s;
-        font-weight: 400;
-        font-family: 'Inter', Helvetica, Arial, sans-serif;
-        width: 100%;
-      }
+## 📥 설치 방법 (1분 완료)
 
-      button:hover {
-        background-color: light-dark(#EAEAEB, #424242);
-      }
+크롬 웹 스토어 심사 대기 없이 새 패치를 바로바로 배포하기 위해 수동 로드 방식을 사용합니다. (Chrome, Edge, Naver Whale 모두 동일)
 
-      .hidden {
-        display: none;
-      }
+1. 우측 **[Releases](../../releases)** 메뉴 또는 **[다운로드 안내 페이지](https://본인깃허브아이디.github.io/저장소이름/)**에서 최신 버전 `.zip` 파일을 다운로드합니다.
+2. 다운로드한 `.zip` 파일을 원하는 위치에 **압축 해제**합니다.  
+   *(주의: 압축을 푼 폴더를 삭제하면 확장 프로그램도 함께 사라지므로 고정된 경로에 보관해 주세요.)*
+3. 브라우저 주소창에 `chrome://extensions` 를 입력해 확장 프로그램 관리 페이지로 이동합니다.
+4. 우측 상단의 **[개발자 모드]** 스위치를 켭니다.
+5. 좌측 상단에 나타나는 **[압축해제된 확장 프로그램을 로드합니다]** 버튼을 클릭하고, 2번에서 압축을 푼 폴더(`manifest.json`이 들어있는 폴더)를 선택합니다.
 
-      /* Loading Spinner Animation */
-      .spinner {
-        margin: 0 auto 1.5rem auto;
-        width: 40px;
-        height: 40px;
-        border: 4px solid light-dark(#f0f0f0, #262626);
-        border-top: 4px solid light-dark(#076eff, #87a9ff); /* Blue color */
-        border-radius: 50%;
-        animation: spin 1s linear infinite;
-      }
+---
 
-      .logo {
-        border-radius: 10px;
-        display: block;
-        margin: 0 auto 2rem auto;
-      }
+## 🔄 새 패치 업데이트 방법
 
-      .logo.hidden {
-        display: none;
-      }
+1. 최신 버전 `.zip` 파일을 새로 다운로드합니다.
+2. **기존에 압축을 풀었던 폴더에 그대로 덮어쓰기** 합니다.
+3. `chrome://extensions` 페이지에서 **DAK.GG 최적 루트 필터** 항목의 **새로고침(↻)** 아이콘을 누르면 즉시 최신 버전이 적용됩니다.
 
-      @keyframes spin {
-        0% {
-          transform: rotate(0deg);
-        }
-        100% {
-          transform: rotate(360deg);
-        }
-      }
-    </style>
-  </head>
-  <body>
-    <div class="container">
-      <img
-        class="logo"
-        src="https://www.gstatic.com/images/branding/productlogos/ai_studio/v1/web-512dp/logo_ai_studio_color_1x_web_512dp.png"
-        alt="AI Studio Logo"
-        width="256"
-        height="256"
-      />
-      <div class="spinner"></div>
-      <div id="error-ui" class="hidden">
-        <div class="icon">
-          <svg
-            version="1.1"
-            xmlns="http://www.w3.org/2000/svg"
-            viewBox="0 0 24 24"
-            width="48px"
-            height="48px"
-            fill="#D73A49"
-          >
-            <path
-              d="M12,2C6.486,2,2,6.486,2,12s4.486,10,10,10s10-4.486,10-10S17.514,2,12,2z M13,17h-2v-2h2V17z M13,13h-2V7h2V13z"
-            />
-          </svg>
-        </div>
-        <div id="stepOne" class="text-container">
-          <h1>Action required to load your app</h1>
-          <p>
-            It looks like your browser is blocking a required security cookie, which is common on
-            older versions of iOS and Safari.
-          </p>
-          <div class="button-container">
-            <button id="authInSeparateWindowButton" onclick="redirectToReturnUrl(true)">Authenticate in new window</button>
-          </div>
-        </div>
-        <div id="stepTwo" class="text-container hidden">
-          <h1>Action required to load your app</h1>
-          <p>
-            It looks like your browser is blocking a required security cookie, which is common on
-            older versions of iOS and Safari.
-          </p>
-          <div class="button-container">
-            <button id="interactButton" onclick="redirectToReturnUrl(false)">Close and continue</button>
-          </div>
-        </div>
-        <div id="stepThree" class="text-container hidden">
-          <h1>Almost there!</h1>
-          <p>
-            Grant permission for the required security cookie below.
-          </p>
-          <div class="button-container">
-            <button id="grantPermissionButton" onclick="grantStorageAccess()">Grant permission</button>
-          </div>
-        </div>
-      </div>
-    </div>
-    <script>
-      const AUTH_FLOW_TEST_COOKIE_NAME = '__SECURE-aistudio_auth_flow_may_set_cookies';
-      const COOKIE_VALUE = 'true';
+---
 
-      function getCookie(name) {
-        const cookies = document.cookie.split(';');
-        for (let i = 0; i < cookies.length; i++) {
-          let cookie = cookies[i].trim();
-          if (cookie.startsWith(name + '=')) {
-            return cookie.substring(name.length + 1);
-          }
-        }
-        return null;
-      }
+## 🔒 보안 및 개인정보 안내
 
-      function setAuthFlowTestCookie() {
-        // Set the cookie's TTL to 1 minute. This is a short lived cookie because it is only used
-        // when the user does not have an auth token or their auth token needs to be reset.
-        // Making this cookie too long-lived allows the user to get into a state where they can't
-        // mint a new auth token.
-        document.cookie = `${AUTH_FLOW_TEST_COOKIE_NAME}=${COOKIE_VALUE}; Path=/; Secure; SameSite=None; Domain=${window.location.hostname}; Partitioned; Max-Age=60;`;
-      }
+* **권한 최소화:** 본 확장 프로그램은 오직 `https://dak.gg/er*` 경로에서만 동작하며, 다른 웹사이트 접근 권한을 요구하지 않습니다.
+* **개인정보 미수집:** 사용자의 로그인 정보, 쿠키, 방문 기록 등 어떠한 개인정보도 수집하거나 외부 서버로 전송하지 않습니다.
+* **투명한 소스 코드:** 모든 동작 코드는 본 저장소에 공개되어 있으며, 로컬 브라우저 내부에서만 실행됩니다.
 
-      /**
-       * Returns true if the test cookie is set, false otherwise.
-       */
-      function authFlowTestCookieIsSet() {
-        return getCookie(AUTH_FLOW_TEST_COOKIE_NAME) === COOKIE_VALUE;
-      }
+---
 
-      /**
-       * Returns the return_url query param as a URL if it has the same scheme and origin as this
-       * page, or null otherwise. The auth script only sends users here with a return url on the
-       * applet's own origin, so any other url (another site, or a scheme such as javascript:,
-       * data: or blob:) is rejected.
-       */
-      function getSameOriginReturnUrl() {
-        const returnUrlStr = new URLSearchParams(window.location.search).get('return_url');
-        if (!returnUrlStr) {
-          return null;
-        }
-        let returnUrl;
-        try {
-          returnUrl = new URL(returnUrlStr);
-        } catch (err) {
-          return null;
-        }
-        if (
-          returnUrl.protocol !== window.location.protocol ||
-          returnUrl.origin !== window.location.origin
-        ) {
-          return null;
-        }
-        return returnUrl;
-      }
+## 🛠 사용 방법
 
-      /**
-       * Redirects to the return url. If autoClose is true, then the return url will be opened in a
-       * new window, and it will be closed automatically when the page loads.
-       * Options:
-       *   storageAccessGranted: if true, appends __storage_access_granted=1 to
-       *   the return url so the Lua auth script can set the test cookie
-       *   server-side (needed for Safari/iOS where document.cookie is blocked).
-       */
-      async function redirectToReturnUrl(autoClose, storageAccessGranted = false) {
-        const returnUrl = getSameOriginReturnUrl();
-        if (!returnUrl) {
-          console.error('Return URL blocked: it must be on the same origin as this page');
-          return;
-        }
-
-        if (storageAccessGranted) {
-          returnUrl.searchParams.set('__storage_access_granted', '1');
-        }
-
-        if (autoClose) {
-          returnUrl.searchParams.set('__auto_close', '1');
-          const url = new URL(window.location.href);
-          url.searchParams.set('return_url', returnUrl.toString());
-          // Land on the cookie check page first, so the user can interact with it before proceeding
-          // to the return url where cookies can be set.
-          window.open(url.toString(), '_blank');
-          const hasAccess = await document.hasStorageAccess();
-          document.querySelector('#stepOne').classList.add('hidden');
-          if (!hasAccess) {
-            document.querySelector('#stepThree').classList.remove('hidden');
-          } else {
-            window.location.reload();
-          }
-        } else {
-          window.location.href = returnUrl.toString();
-        }
-      }
-
-      /**
-       * Grants the browser permission to set cookies. If successful, then it redirects to the
-       * return url.
-       */
-      async function grantStorageAccess() {
-        try {
-          await document.requestStorageAccess();
-          // Recent Safari/iOS versions block document.cookie entirely in
-          // cross-site iframes, even after requestStorageAccess(). Only
-          // server-side Set-Cookie headers work. Signal to the Lua auth script
-          // via query param so it can set the test cookie server-side.
-          redirectToReturnUrl(false, /* storageAccessGranted= */ true);
-        } catch (err) {
-          console.log('error after button click: ', err);
-        }
-      }
-
-      /**
-       * Verifies that the browser can set cookies. If it can, then it redirects to the return url.
-       * If it can't, then it shows the error UI.
-       */
-      function verifyCanSetCookies() {
-        setAuthFlowTestCookie();
-        if (authFlowTestCookieIsSet()) {
-          // Check if we are on the auto-close flow, and if so show the interact button.
-          const returnUrl = getSameOriginReturnUrl();
-          const autoClose = returnUrl !== null && returnUrl.searchParams.has('__auto_close');
-          if (autoClose) {
-            document.querySelector('#stepOne').classList.add('hidden');
-            document.querySelector('#stepTwo').classList.remove('hidden');
-          } else {
-            redirectToReturnUrl(false);
-            return;
-          }
-        }
-        // The cookie could not be set, so initiate the recovery flow.
-        document.querySelector('.logo').classList.add('hidden');
-        document.querySelector('.spinner').classList.add('hidden');
-        document.querySelector('#error-ui').classList.remove('hidden');
-      }
-
-      // Start the cookie verification process.
-      verifyCanSetCookies();
-    </script>
-  </body>
-</html>
+1. [DAK.GG 이터널 리턴](https://dak.gg/er) 페이지에 접속합니다.
+2. 브라우저 우측 상단 확장 프로그램 아이콘 목록에서 **DAK.GG 최적 루트 필터**를 클릭합니다.
+3. 원하는 실험체와 옵션을 선택하면 상위 티어 교차검증이 완료된 최적 루트 TOP 5가 즉시 분석됩니다.
