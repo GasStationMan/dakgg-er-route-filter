@@ -3,7 +3,7 @@
 닥지지(`dak.gg/er`)에서 이터널 리턴 루트를 검색할 때 **군중심리가 반영된 추천루트 혹은 최신 패치를 
 반영하지 못한 루트를 분리하여 검색**하기 위해 제작된 크롬 계열 브라우저 전용 확장 프로그램입니다.
 
-👉 **[최신 버전 다운로드 및 안내 페이지 바로가기][https://gasstationman.github.io/dakgg-route-filter/])**  
+👉 **[최신 버전 다운로드 및 안내 페이지 바로가기](https://gasstationman.github.io/dakgg-route-filter/])**  
 *(위 페이지에서 항상 최신 버전 `.zip` 파일과 패치 노트를 확인하실 수 있습니다.)*
 
 ---
@@ -23,7 +23,7 @@
 크롬 기반 브라우저(Chrome, Microsoft Edge, Naver Whale) 모두 동일한 방식으로 설치할 수 있습니다.
 
 ### 1단계: 최신 파일 다운로드 및 압축 해제
-1. 우측 **[Releases](../../releases)** 메뉴 또는 **[다운로드 안내 페이지][https://gasstationman.github.io/dakgg-route-filter/]**에서 최신 버전 `.zip` 파일을 다운로드합니다.
+1. 우측 **[Releases](../../releases)** 메뉴 또는 **[다운로드 안내 페이지](https://gasstationman.github.io/dakgg-route-filter/)**에서 최신 버전 `.zip` 파일을 다운로드합니다.
 2. 다운로드한 `.zip` 파일을 원하는 위치에 **압축 해제**합니다.  
    *(주의: 압축을 푼 폴더를 삭제하거나 이동하면 확장 프로그램이 비활성화되므로 고정된 경로에 보관해 주세요.)*
 
